@@ -1,0 +1,42 @@
+{
+  "stones": [
+    {
+      "id": "st_0001",
+      "name": "Warrior Ninja",
+      "rarity": "EPIC",
+      "category": "stones",
+      "iconUrl": "https://raw.githubusercontent.com/mk29654535860-stack/go_s_stones/main/stones/st_0001.png",
+      "isUnlocked": true,
+      "level": 1,
+      "shards": 10,
+      "shardsRequired": 10,
+      "winsTowardsUpgrade": 10,
+      "winsRequiredForUpgrade": 10,
+      "upgradesInCycle": 5,
+      "upgradesPerFullBar": 20,
+      "baseWeightStat": 0.2,
+      "baseCleanStat": 0.2,
+      "upgradeCost": 2000,
+      "findSourceText": "Find it in chests!"
+    },
+    {
+      "id": "st_0002",
+      "name": "Royal S",
+      "rarity": "LEGENDARY",
+      "category": "s_stone",
+      "iconUrl": "https://raw.githubusercontent.com/mk29654535860-stack/go_s_stones/main/stones/st_0002.png",
+      "isUnlocked": false,
+      "level": 1,
+      "shards": 2,
+      "shardsRequired": 10,
+      "winsTowardsUpgrade": 0,
+      "winsRequiredForUpgrade": 10,
+      "upgradesInCycle": 0,
+      "upgradesPerFullBar": 20,
+      "baseWeightStat": 0.0,
+      "baseCleanStat": 0.0,
+      "upgradeCost": 2000,
+      "findSourceText": "Find it in chests!"
+    }
+  ]
+}
